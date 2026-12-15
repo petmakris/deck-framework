@@ -1,3 +1,9 @@
+> **This repository is archived.** The tool is maintained in another repository since 15 December 2026, and its releases come from there.
+
+The files are served at https://petmakris.github.io/deck-framework/v1.6.0/deck.css and deck.js.
+
+---
+
 # deck-framework
 
 Shared CSS and JS for the single-file HTML presentation decks built by the `/slides`
